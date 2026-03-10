@@ -1,0 +1,12 @@
+.information {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+}
+
+.status {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+}
